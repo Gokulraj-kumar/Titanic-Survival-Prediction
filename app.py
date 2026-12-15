@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("titanic_model.pkl")
+model = joblib.load("Titanic_model.pkl")
 
 # Application title
 st.title("🚢 Titanic Survival Prediction")
